@@ -1,2 +1,2 @@
-# pizza-hut-sales-analysis
+# pizzahut_analysis.sql
 SQL and Tableau project analyzing sales trends
